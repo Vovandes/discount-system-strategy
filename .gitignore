@@ -1,0 +1,30 @@
+# Папка сборки CMake
+build/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# CLion
+.idea/
+
+# Скомпилированные файлы
+*.exe
+*.out
+*.o
+*.obj
+
+# Файлы объектных библиотек
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Файл compile_commands.json (опционально, может генериться CMake)
+compile_commands.json
